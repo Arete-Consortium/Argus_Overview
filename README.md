@@ -1,4 +1,4 @@
-# Argus Overview
+# Argus Overview v3.3.0
 
 **Frozen for reference · Desktop software for EVE Online**
 
