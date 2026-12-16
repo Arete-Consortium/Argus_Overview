@@ -1,22 +1,23 @@
-> **STATUS: FROZEN as of 2026-06-22**  
-> This repository is no longer actively developed. See [AreteDriver/notes/decisions/2026-04-21-portfolio-triage.md](https://github.com/AreteDriver/notes/blob/main/decisions/2026-04-21-portfolio-triage.md) for context.  
-> Archived for reference. No new deploys or feature work.
->
-> ---
->
+# Argus Overview
 
-# Argus Overview v3.3.0
+**Frozen for reference · Desktop software for EVE Online**
 
-**The Complete Professional Multi-Boxing Solution for EVE Online**
+Argus lets a player preview several windows and switch between them using hotkeys. Feature development is paused. Historical install instructions below describe earlier releases.
+
+## Review the interface
+
+Start with the [screenshots](#screenshots). In the [replay strip tests](tests/test_replay_strip.py), the pointer moves to frame three before the list shrinks to one frame. The test expects the old selection to clear. Another test verifies that the strip has a fixed height.
+
+Linux window management requires X11 or compatible XWayland windows. See [platform support](#platform-support) before trying a historical build.
 
 [![PyPI](https://img.shields.io/pypi/v/argus-overview)](https://pypi.org/project/argus-overview/)
 [![Python](https://img.shields.io/pypi/pyversions/argus-overview)](https://pypi.org/project/argus-overview/)
-[![CI](https://github.com/AreteDriver/Argus_Overview/actions/workflows/ci.yml/badge.svg)](https://github.com/AreteDriver/Argus_Overview/actions)
+[![CI](https://github.com/Arete-Consortium/Argus_Overview/actions/workflows/ci.yml/badge.svg)](https://github.com/Arete-Consortium/Argus_Overview/actions)
 [![License](https://img.shields.io/badge/license-MIT-orange)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-lightgrey)]()
-[![Downloads](https://img.shields.io/github/downloads/AreteDriver/Argus_Overview/total)](https://github.com/AreteDriver/Argus_Overview/releases)
+[![Downloads](https://img.shields.io/github/downloads/Arete-Consortium/Argus_Overview/total)](https://github.com/Arete-Consortium/Argus_Overview/releases)
 
-## Quick Install
+## Historical installation instructions
 
 **Linux (pip):**
 ```bash
@@ -26,18 +27,12 @@ argus-overview
 
 **Linux (portable — no install):**
 ```bash
-# Download from https://github.com/AreteDriver/Argus_Overview/releases
+# Download from https://github.com/Arete-Consortium/Argus_Overview/releases
 tar -xzf Argus-Overview-*-Linux.tar.gz && cd argus-overview-linux
 ./run.sh
 ```
 
-**Windows:** Download the `.exe` from [Releases](https://github.com/AreteDriver/Argus_Overview/releases) and run it.
-
-**1,875 tests · 96% coverage · 2,500+ downloads**
-
-> Cross-platform support (Windows native, Mac) planned for v3. Community interest in Qt/Rust port welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
-
----
+**Windows:** Download the `.exe` from [Releases](https://github.com/Arete-Consortium/Argus_Overview/releases) and run it.
 
 ## Screenshots
 
@@ -71,8 +66,8 @@ General settings with auto-save and notifications.
 
 | Platform | Status | Download |
 |----------|--------|----------|
-| **Linux** | Full-featured native application | [Portable Tarball / AppImage](https://github.com/AreteDriver/Argus_Overview/releases) |
-| **Windows** | Full-featured native application | [Windows .exe](https://github.com/AreteDriver/Argus_Overview/releases) |
+| **Linux** | Full-featured native application | [Portable Tarball / AppImage](https://github.com/Arete-Consortium/Argus_Overview/releases) |
+| **Windows** | Full-featured native application | [Windows .exe](https://github.com/Arete-Consortium/Argus_Overview/releases) |
 
 - **Linux**: X11/XWayland support with native tools (xdotool, wmctrl). **Portable tarball** runs directly after unpacking.
 - **Windows**: Native Win32 API implementation. No external tools required.
@@ -361,7 +356,7 @@ argus-overview
 
 #### Option 2: Portable Tarball (No Installation)
 
-Download the portable tarball from [Releases](https://github.com/AreteDriver/Argus_Overview/releases) - runs directly after extraction with no installation required.
+Download the portable tarball from [Releases](https://github.com/Arete-Consortium/Argus_Overview/releases) - runs directly after extraction with no installation required.
 
 ```bash
 # Download and extract
@@ -381,10 +376,10 @@ This is the simplest option - just unpack and run. The tarball includes a bundle
 
 ```bash
 # One-liner install
-curl -sSL https://raw.githubusercontent.com/AreteDriver/Argus_Overview/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/Arete-Consortium/Argus_Overview/main/install.sh | bash
 
 # Or manual installation
-git clone https://github.com/AreteDriver/Argus_Overview
+git clone https://github.com/Arete-Consortium/Argus_Overview
 cd Argus_Overview
 ./install.sh
 
